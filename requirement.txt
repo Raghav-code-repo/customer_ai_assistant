@@ -1,0 +1,8 @@
+fastmcp
+fastapi 
+uvicorn
+langchain 
+langchain-community 
+requests
+httpx
+mcp
